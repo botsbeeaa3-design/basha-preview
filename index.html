@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="باشا شوب — سوق التجار المصريين: متاجر قريبة منك في مكان واحد">
+
+  <!-- Item 46: smart-link previews (WhatsApp/Facebook/Telegram read OG tags). -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="باشا شوب">
+  <meta property="og:title" content="باشا شوب | سوق التجار المصريين">
+  <meta property="og:description" content="متاجر قريبة منك في مكان واحد — تصفح المنتجات وتواصل مع التاجر مباشرة.">
+  <meta property="og:image" content="https://bashashop.web.app/icons/Icon-512.png">
+  <meta name="twitter:card" content="summary">
+
+  <!--
+    Uncomment the tag below to lay the app out underneath the parts of the
+    screen that the device obstructs, such as a display cutout, the rounded
+    corners of the screen, or a home indicator.
+
+    Without it, the browser keeps the app clear of them, and `SafeArea` and
+    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
+    screen, and it is up to the app to keep its own content out of the way,
+    which is what `SafeArea` is for.
+  -->
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Basha Shop - باشا شوب">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Basha Shop - باشا شوب</title>
+  <link rel="manifest" href="manifest.json">
+  <script src="install_hint.js" defer></script>
+  <style>
+    html,body{margin:0;height:100%;background:#0b0f1a}
+    #wk-splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;color:#8fa6ff;font-family:system-ui,sans-serif;z-index:0}
+    #wk-splash .sp{width:34px;height:34px;border:3px solid #1d2a5a;border-top-color:#4169e1;border-radius:50%;animation:wk 0.9s linear infinite}
+    @keyframes wk{to{transform:rotate(360deg)}}
+    /* a11y: with dir=rtl the engine parks the semantics scroll container off-screen,
+       so tappable nodes (buttons) are clipped out of hit-testing and screen readers
+       cannot activate them. LTR direction here only affects geometry math; the
+       accessible labels stay Arabic and land over their visual widgets. */
+    flt-semantics-host{direction:ltr !important}
+  </style>
+</head>
+<body>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <div id="wk-splash"><div class="sp"></div><div>باشا شوب</div></div>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
+
